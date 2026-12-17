@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Atividade 02 - Paleta de cores</title>
+  <style>
+    body {
+      background-color: #FFFFFF;
+      font-family: Arial, sans-serif;
+      padding: 32px;
+    }
+
+    h1 {
+      color: #004A8D;
+    }
+
+    p {
+      color: rgb(10, 39, 72);
+    }
+
+    .btn {
+      background: #F7941D;
+      color: #fff;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Título da página</h1>
+  <p>Texto de exemplo para testar o contraste e a leitura na tela.</p>
+  <button class="btn">Botão de ação</button>
+</body>
+</html>
